@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Raw and intermediate datasets
+data/raw/
+data/intermediate/
+
+# Temporary files
+*.log
+.DS_Store

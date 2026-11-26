@@ -1,0 +1,75 @@
+PROJECT ROADMAP
+
+Phase 1 — Project Foundation
+- Define analytical objectives and research questions.
+- Collect historical World Cup datasets.
+- Understand dataset structure and relationships.
+- Create a data dictionary and data-quality report.
+Deliverable: Project scope, source documentation, raw datasets and Excel audit workbook.
+
+
+
+Phase 2 — Data Cleaning & Excel Analysis
+- Handle missing values and duplicates.
+- Standardize data formats.
+- Use XLOOKUP, INDEX-MATCH, SUMIFS, COUNTIFS and IFERROR.
+- Build PivotTables and preliminary reports.
+Deliverable: Cleaned datasets and an Excel analytical workbook.
+
+
+
+Phase 3 — SQL Database & Analysis
+- Design a relational database.
+- Create tables with primary and foreign keys.
+- Import cleaned datasets into PostgreSQL.
+- Practice joins, CTEs, subqueries, window functions and aggregations.
+- Answer research questions using SQL.
+Deliverable: Database schema, SQL scripts and documented query results.
+
+
+
+Phase 4 — Python EDA
+- Use Pandas and NumPy for data manipulation.
+- Conduct univariate, bivariate and multivariate analysis.
+- Engineer analytical features.
+- Identify patterns, outliers and anomalies.
+- Visualize findings using Matplotlib, Seaborn and Plotly.
+Deliverable: Well-documented Jupyter notebooks.
+
+
+
+Phase 5 — Statistical Analysis
+- Correlation analysis.
+- Hypothesis testing.
+- Confidence intervals.
+- Regression analysis.
+- Compare historical periods and team performance.
+Deliverable: Statistical investigation report with interpretations.
+
+
+
+Phase 6 — Power BI Dashboard
+- Connect Power BI to your prepared data.
+- Build a data model.
+- Create DAX measures.
+- Develop interactive reports.
+- Add slicers, drill-throughs and cross-filtering.
+Deliverable: Interactive World Cup analytics dashboard.
+
+
+
+Phase 7 — Analytical Reporting
+- Identify five to ten meaningful findings.
+- Explain patterns and anomalies.
+- Support conclusions with numbers and charts.
+- Write an executive summary.
+Deliverable: A concise analytical report.
+
+
+
+Phase 8 — Portfolio & Deployment
+- Organize GitHub repository.
+- Document methodology and limitations.
+- Add screenshots and dashboard access.
+- Publish a project walkthrough.
+Deliverable: Recruiter-ready GitHub portfolio.
